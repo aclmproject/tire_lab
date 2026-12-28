@@ -1,0 +1,15 @@
+{
+  "product": "ACLM Tire Knowledge",
+  "channel": "v1",
+  "schema_version": "2.0.0",
+  "version": "1.21.0",
+  "file_name": "ACLM_Tire_Knowledge_v1.21.0.json",
+  "release_page": "https://github.com/aclmproject/tire_lab/tree/main/knowledge/v1",
+  "download_url": "https://raw.githubusercontent.com/aclmproject/tire_lab/main/knowledge/v1/releases/ACLM_Tire_Knowledge_v1.21.0.json",
+  "sha256": "984cc4ef7ec8e1b78a4b26394799144c5b3ef252ead6d0e3c5dca6fb70108bb3",
+  "release_content_sha256": "2e98418ad4bbb81e21fb0216a2681e87e1aa70cf2298a23f519b0989a492aaa8",
+  "published_utc": "2026-12-28T17:51:53Z",
+  "notes": "Knowledge for Tire Lab V1. Schema 2 with separate tread, core, performance and transient temperature definitions. Historical reconstructions remain provisional.",
+  "package_url": "https://raw.githubusercontent.com/aclmproject/tire_lab/main/knowledge/v1/ACLM_Tire_Knowledge_current.package.json",
+  "package_sha256": "673a436209b9c4801cc5ce9c831162660fafe3609ce25962678bbeb3621504b9"
+}
